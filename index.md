@@ -13,4 +13,4 @@
 | 6 | Сок | @DashaKukartseva | готово |
 | 7 | Ремонт | @Mavrussia | готово |
 | 8 | Финал | @amorfix | готово |
-| 9 | Эпилог | @firesiemens | — |
+| 9 | Эпилог | @firesiemens | готово |
