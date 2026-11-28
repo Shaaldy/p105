@@ -8,7 +8,7 @@
 | 1 | Дверь в подвале | @Shaaldy | готово |
 | 2 | Бал на Крэншоу | @IvanZonov | — |
 | 1 | Дверь в подвале | @Shaaldy | — |
-| 2 | Бал на Крэншоу | @IvanZonov | готово |
+| 2 | Бал на Крэншоу | @IvanZonov | — |
 | 3 | Дождь | @elhates13 | — |
 | 4 | Лоурайдер | @var1etas | — |
 | 5 | Столб | @MikhailZhuravlevUrFU | — |
