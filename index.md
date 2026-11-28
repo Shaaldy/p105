@@ -9,7 +9,7 @@
 | 2 | Бал на Крэншоу | @IvanZonov | — |
 | 1 | Дверь в подвале | @Shaaldy | — |
 | 2 | Бал на Крэншоу | @IvanZonov | готово |
-| 3 | Дождь | @elhates13 | — |
+| 3 | Дождь | @elhates13 | готово |
 | 4 | Лоурайдер | @var1etas | — |
 | 5 | Столб | @MikhailZhuravlevUrFU | — |
 | 6 | Сок | @DashaKukartseva | — |
