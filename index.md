@@ -12,5 +12,5 @@
 | 5 | Столб | @MikhailZhuravlevUrFU | готово |
 | 6 | Сок | @DashaKukartseva | готово |
 | 7 | Ремонт | @Mavrussia | готово |
-| 8 | Финал | @amorfix | — |
+| 8 | Финал | @amorfix | готово |
 | 9 | Эпилог | @firesiemens | — |
