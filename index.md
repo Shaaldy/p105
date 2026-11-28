@@ -11,6 +11,6 @@
 | 4 | Лоурайдер | @var1etas | — |
 | 5 | Столб | @MikhailZhuravlevUrFU | — |
 | 6 | Сок | @DashaKukartseva | — |
-| 7 | Ремонт | @Mavrussia | — |
+| 7 | Ремонт | @Mavrussia | готово |
 | 8 | Финал | @amorfix | — |
 | 9 | Эпилог | @firesiemens | — |
