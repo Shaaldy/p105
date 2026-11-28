@@ -5,18 +5,12 @@
 
 | Серия | Название | Автор | Статус |
 |---|---|---|---|
-| 1 | Дверь в подвале | @Shaaldy | — |
-| 2 | Бал на Крэншоу | @IvanZonov | — |
-| 3 | Дождь | @elhates13 | — |
-| 4 | Лоурайдер | @var1etas | — |
-| 5 | Столб | @MikhailZhuravlevUrFU | — |
-| 6 | Сок | @DashaKukartseva | готово |
 | 1 | Дверь в подвале | @Shaaldy | готово |
 | 2 | Бал на Крэншоу | @IvanZonov | готово |
 | 3 | Дождь | @elhates13 | готово |
 | 4 | Лоурайдер | @var1etas | готово |
 | 5 | Столб | @MikhailZhuravlevUrFU | готово |
-| 6 | Сок | @DashaKukartseva | — |
+| 6 | Сок | @DashaKukartseva | готово |
 | 7 | Ремонт | @Mavrussia | — |
 | 8 | Финал | @amorfix | — |
 | 9 | Эпилог | @firesiemens | — |
